@@ -16,3 +16,13 @@ Note that this is a cheat-sheet used for convenience but that the BOM is the off
 | R3 | 100 ohm |  LED 1
 | R4 | 100 ohm | LED 2
 | R5 | 10k ohm |
+
+## Hookups
+
+LED1:
+  Left: 5V
+  Right: Ground
+
+LED2:
+  Left: Ground
+  Right: 5V
