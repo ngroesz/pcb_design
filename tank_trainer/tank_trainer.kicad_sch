@@ -2737,6 +2737,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.245 87.63) (xy 179.07 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3da48c5b-5b40-4227-920a-44c43ad2a730")
+	)
+	(wire
+		(pts
 			(xy 49.53 127) (xy 172.72 127)
 		)
 		(stroke
@@ -2827,6 +2837,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 80.01) (xy 184.785 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a278092-d627-4952-96c7-3082c301f800")
+	)
+	(wire
+		(pts
 			(xy 133.35 77.47) (xy 135.89 77.47)
 		)
 		(stroke
@@ -2857,16 +2877,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.245 87.63) (xy 184.785 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9368b4e8-ae15-4ddf-9f63-60a0381a5c67")
-	)
-	(wire
-		(pts
 			(xy 82.55 82.55) (xy 82.55 92.71)
 		)
 		(stroke
@@ -2874,16 +2884,6 @@
 			(type default)
 		)
 		(uuid "9501820b-cad3-4116-9f55-98be24b5988d")
-	)
-	(wire
-		(pts
-			(xy 184.785 87.63) (xy 184.785 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a326be7-a6e4-485a-a083-259099a66985")
 	)
 	(wire
 		(pts
@@ -2904,6 +2904,16 @@
 			(type default)
 		)
 		(uuid "a7412015-fb5f-4f56-802e-1ce456781d15")
+	)
+	(wire
+		(pts
+			(xy 179.07 87.63) (xy 179.07 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5470942-00cf-42fa-b1a8-b6ca401fa980")
 	)
 	(wire
 		(pts
@@ -5007,7 +5017,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 189.865 85.09 180)
+		(at 189.865 82.55 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5016,7 +5026,7 @@
 		(fields_autoplaced yes)
 		(uuid "b798cd7a-b917-4f75-a300-d3af0cb9a835")
 		(property "Reference" "Button1"
-			(at 191.135 82.5499 0)
+			(at 191.135 80.0099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5025,7 +5035,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 191.135 85.0899 0)
+			(at 191.135 82.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5034,7 +5044,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical"
-			(at 189.865 85.09 0)
+			(at 189.865 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5043,7 +5053,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 189.865 85.09 0)
+			(at 189.865 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5052,7 +5062,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 189.865 85.09 0)
+			(at 189.865 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5443,6 +5453,7 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "C_Small"
@@ -5452,6 +5463,7 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
