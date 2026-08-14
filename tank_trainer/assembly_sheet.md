@@ -20,9 +20,26 @@ Note that this is a cheat-sheet used for convenience but that the BOM is the off
 ## Hookups
 
 LED1:
-  Left: 5V
-  Right: Ground
+  1: 5V
+  2: Ground
 
 LED2:
-  Left: Ground
-  Right: 5V
+  1: Ground
+  2: 5V
+
+IR Rx:
+  1: Signal
+  2: Gnd
+  3: V+
+
+IR Tx:
+  1: Gnd
+  2: Signal
+
+Beacon:
+  1: Gnd
+  2: V+
+
+Power In:
+  1: Vs
+  2: Gnd

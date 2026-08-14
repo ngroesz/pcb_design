@@ -1,3 +1,5 @@
 for next version:
   - add capacitor to switch
   - labels are unreadable. not sure if that's a thing i should fix ...
+  - move programming header out to match main board
+  - consider to switch beacon pins
