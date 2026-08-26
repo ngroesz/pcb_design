@@ -1,3 +1,2 @@
-TODO for version turrent board 0.11
-- can I restore labels without increasing board size?
-- consider to move all power pins to #1
+TODO for version turrent board 0.12
+- add dot to crystal pin #1

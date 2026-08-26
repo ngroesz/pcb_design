@@ -2010,7 +2010,7 @@
 		(descr "JST EH series connector, B2B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST EH vertical")
 		(property "Reference" "Power1"
-			(at 1.25 -2.8 90)
+			(at 0.75 3.5 90)
 			(layer "F.SilkS")
 			(uuid "954a9830-ad6d-4d7c-92ee-21f7ecb42ef4")
 			(effects
@@ -2365,7 +2365,7 @@
 		(descr "JST EH series connector, B4B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST EH vertical")
 		(property "Reference" "Distance1"
-			(at 3.75 -2.8 0)
+			(at 4.0616 3.542 0)
 			(layer "F.SilkS")
 			(uuid "2a4849e9-5cea-4de7-9bde-7047e34f37a8")
 			(effects
@@ -2378,6 +2378,7 @@
 		(property "Value" "Conn_01x04_Male"
 			(at 3.75 3.4 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "80329240-1f70-4f09-adf7-8a3b1e8b9df2")
 			(effects
 				(font
@@ -3102,7 +3103,7 @@
 		(descr "JST EH series connector, B4B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST EH vertical")
 		(property "Reference" "SigIn1"
-			(at 3.75 -2.8 90)
+			(at 3.999988 3.249998 90)
 			(layer "F.SilkS")
 			(uuid "1c4a4129-3ef1-4117-9048-935fa2ff0c26")
 			(effects
@@ -3115,6 +3116,7 @@
 		(property "Value" "Conn_01x04_Male"
 			(at 3.75 3.4 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "5e3ccae6-e91b-45c9-8d28-b724c914927e")
 			(effects
 				(font
@@ -3478,7 +3480,7 @@
 		(descr "JST EH series connector, B2B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST EH vertical")
 		(property "Reference" "Beacon1"
-			(at 1.25 -2.8 90)
+			(at 1.249988 3.499998 90)
 			(layer "F.SilkS")
 			(uuid "491521b5-abcb-4b85-99f8-ad99a7b3ef96")
 			(effects
@@ -4574,7 +4576,7 @@
 		(descr "JST EH series connector, B3B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST EH vertical")
 		(property "Reference" "IRRx1"
-			(at 2.5 -2.8 90)
+			(at 2.5 3.5 90)
 			(layer "F.SilkS")
 			(uuid "f8d6a90f-4a5d-4a03-88ca-27e1d4b3b125")
 			(effects
@@ -4587,6 +4589,7 @@
 		(property "Value" "Conn_01x03_Male"
 			(at 2.5 3.4 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "87b0d27d-8c92-47f5-b6cf-66578b6858e7")
 			(effects
 				(font
@@ -4939,7 +4942,7 @@
 		(descr "JST EH series connector, B2B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST EH vertical")
 		(property "Reference" "IRTx1"
-			(at 1.25 -2.8 0)
+			(at 1.249998 3.550012 0)
 			(layer "F.SilkS")
 			(uuid "06e5f2ba-84df-4214-b7b2-f6087176c398")
 			(effects
@@ -5288,8 +5291,8 @@
 		)
 	)
 	(gr_line
-		(start 221.5 87)
-		(end 221.5 124.5)
+		(start 222.749998 87)
+		(end 222.749998 126.000024)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -5298,8 +5301,8 @@
 		(uuid "214233dc-f7ec-4570-8497-a452830c805b")
 	)
 	(gr_line
-		(start 181 124.5)
-		(end 181 87)
+		(start 179.749998 126.000012)
+		(end 179.749998 87)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -5308,8 +5311,8 @@
 		(uuid "3b78f07d-b588-4f2a-b13d-6203a4505860")
 	)
 	(gr_line
-		(start 221.5 87)
-		(end 181 87)
+		(start 222.749998 87)
+		(end 179.749998 87)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -5318,8 +5321,8 @@
 		(uuid "c2dcff93-01d8-430e-91db-b679b06ee963")
 	)
 	(gr_line
-		(start 221.5 124.5)
-		(end 181 124.5)
+		(start 222.749998 126.000024)
+		(end 179.749998 126.000012)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -5349,14 +5352,26 @@
 			)
 		)
 	)
-	(gr_text "Turret Board v0.10\nLaser Tag Robot Tank\nM.I.A.R. Labs\nnick.groesz@gmail.com"
-		(at 201.3 104.5 0)
+	(gr_text "Turret Board v0.12	\nLaser Tag Robot Tank\nM.I.A.R. Labs"
+		(at 198.749998 102.500012 0)
 		(layer "B.SilkS")
 		(uuid "a8147644-c500-4e99-9201-56ac7d03a626")
 		(effects
 			(font
 				(size 1.5 1.5)
 				(thickness 0.3)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "https://github.com/ngroesz/pcb_design/tree/master/tank/turret_board"
+		(at 201.749998 125.250012 0)
+		(layer "B.SilkS")
+		(uuid "e7fd61d0-6f8d-4021-a50c-c03a508ccd19")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
 			)
 			(justify mirror)
 		)
@@ -6051,19 +6066,27 @@
 	)
 	(segment
 		(start 204.05 90.26)
-		(end 204.05 95.62)
+		(end 204.05 97.00249)
 		(width 0.25)
 		(layer "F.Cu")
 		(net 11)
-		(uuid "84be6aa0-9f8a-4486-ba56-d6d300ae0e28")
+		(uuid "077486ef-7173-488a-a67c-78d330cd8c6c")
 	)
 	(segment
-		(start 204.05 95.62)
+		(start 205.23751 98.19)
 		(end 206.62 98.19)
 		(width 0.25)
 		(layer "F.Cu")
 		(net 11)
-		(uuid "8d90c7cc-28e8-4343-8b12-4fcd7cc025df")
+		(uuid "85d84121-9c08-4452-ad4a-26b188a9cd57")
+	)
+	(segment
+		(start 204.05 97.00249)
+		(end 205.23751 98.19)
+		(width 0.25)
+		(layer "F.Cu")
+		(net 11)
+		(uuid "e07a7969-b846-48d0-a785-ee7f65f1c02a")
 	)
 	(embedded_fonts no)
 )
