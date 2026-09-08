@@ -1,4 +1,1 @@
-for next version
-  - 5 pin LED connector
-  - maybe add 100 nF caps to bump switches?
-  - the programming header could be moved out another 2mm
+- last version had unused traces but there aren't currently any other outstanding issues

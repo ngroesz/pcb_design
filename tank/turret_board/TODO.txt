@@ -1,2 +1,0 @@
-TODO for version turrent board 0.12
-- add dot to crystal pin #1

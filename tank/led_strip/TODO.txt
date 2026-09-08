@@ -1,0 +1,1 @@
+- flipping the connector would mean that the connection mirrors that of the main board
