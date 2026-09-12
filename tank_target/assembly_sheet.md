@@ -12,7 +12,7 @@ Note that this is a cheat-sheet used for convenience but that the BOM is the off
 | C5 | 22pF | C5 and C6 are in the wrong places |
 | C6 | 100nF | C5 and C6 are in the wrong places |
 | R1 | 47 ohm | Beacon 1 |
-| R2 | | IR Tx |
+| R2 | 680 ohm | IR Tx |
 | R3 | 100 ohm |  LED 1
 | R4 | 100 ohm | LED 2
 | R5 | 10k ohm |
