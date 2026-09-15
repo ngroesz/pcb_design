@@ -391,7 +391,7 @@
 		(descr "CP, Radial series, Radial, pin pitch=2.50mm, diameter=6.3mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.50mm diameter 6.3mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C4"
-			(at 1.25 -4.4 0)
+			(at -1.5 -3.75 0)
 			(layer "F.SilkS")
 			(uuid "0f4b4dc8-feb1-4d06-a73d-076ace7fd8e2")
 			(effects
@@ -2009,7 +2009,6 @@
 		(property "Reference" "C6"
 			(at 1.25 -2.5 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "c5199b2a-7836-4823-8d6e-f7c9b66b7e88")
 			(effects
 				(font
@@ -2331,7 +2330,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C15"
-			(at 1.25 -2.5 90)
+			(at 0 2.75 90)
 			(layer "F.SilkS")
 			(uuid "587b9dd3-298a-4abe-9684-c80889a33f8a")
 			(effects
@@ -5317,7 +5316,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C14"
-			(at 1.25 -2.5 90)
+			(at 5.75 1 90)
 			(layer "F.SilkS")
 			(uuid "2da63137-e37e-44bf-98c0-1302cbd28edf")
 			(effects
@@ -7391,7 +7390,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C8"
-			(at 1.25 -2.5 180)
+			(at 1.25 2.5 180)
 			(layer "F.SilkS")
 			(uuid "97e28761-f48b-403a-bfe9-00fd675ad395")
 			(effects
@@ -10444,9 +10443,9 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x05_Pin"
+		(property "Value" "LEDs"
 			(at 5 3.4 270)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "a4dae8e0-b793-427a-a022-c9f9f85d9c59")
 			(effects
 				(font
@@ -14159,7 +14158,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C11"
-			(at 1.25 -2.5 90)
+			(at -3.25 0 90)
 			(layer "F.SilkS")
 			(uuid "023f1d54-23d7-49b7-8182-81a058d99f39")
 			(effects
@@ -14380,7 +14379,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C12"
-			(at 1.25 -2.5 90)
+			(at 5.25 -0.25 90)
 			(layer "F.SilkS")
 			(uuid "0191eaeb-0ca3-4cd4-8e61-146659071d3d")
 			(effects
@@ -15722,7 +15721,7 @@
 		(descr "CP, Radial series, Radial, pin pitch=2.00mm, diameter=4mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.00mm diameter 4mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C3"
-			(at 1 -3.25 0)
+			(at -2.0274 -1.25 0)
 			(layer "F.SilkS")
 			(uuid "48937f7e-0ced-4d9c-a762-03d2139f0aab")
 			(effects
@@ -16786,7 +16785,7 @@
 			(uuid "98edd963-cb5c-4171-b929-007560d021c2")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 1 0 0)
+			(at -2.0274 -1.25 0)
 			(layer "F.Fab")
 			(uuid "7d2f2fd1-b8ee-4d23-ab2a-0d961fe0068e")
 			(effects
@@ -16943,8 +16942,8 @@
 		(layer "Edge.Cuts")
 		(uuid "d72f035c-f69e-4c8d-9975-d8610829fc28")
 	)
-	(gr_text "github.com/ngroesz/pcb_design/tree/master/tank/main_board"
-		(at 138 85.75 0)
+	(gr_text "github.com/ngroesz/pcb_design"
+		(at 150.75 85 0)
 		(layer "B.SilkS")
 		(uuid "33036728-fcb3-43cd-8741-290cb64210a2")
 		(effects
