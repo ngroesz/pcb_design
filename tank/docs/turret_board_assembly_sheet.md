@@ -6,7 +6,8 @@
 | --- | --- | --- |
 | R1 | 680k Ω | IR Tx - 680k Ω is a good compromise between retaining range and avoiding reflection |
 | R2 | 47 Ω| IR Beacon - We want the beacon as bright as possible. 47 Ω is near the upper limit while retaining durability |
-| R3 | 100 Ω | |
+| R3 | 10k Ω | |
+| R4 | 100 Ω | |
 | C1 | 10uF | |
 | C2 | 100nF | |
 | C3 | 100nF ||
