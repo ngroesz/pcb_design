@@ -1791,22 +1791,10 @@
 		(uuid "64219ce2-a1a3-492b-809f-30f7dd822d6b")
 	)
 	(junction
-		(at 92.075 38.735)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b4f52ca-b83a-4710-aa75-1e6e11433499")
-	)
-	(junction
 		(at 62.23 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "96cc7bcd-358c-4ed0-9c5b-11b104b0c28c")
-	)
-	(junction
-		(at 87.63 38.735)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c4de4b0c-2694-4a5d-adf4-3631f27b8224")
 	)
 	(junction
 		(at 33.02 80.01)
@@ -1815,22 +1803,10 @@
 		(uuid "cade26ec-8a44-45a0-aef8-23aef75bab6f")
 	)
 	(junction
-		(at 92.075 33.655)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d40dec68-6c34-4e17-80d3-e3f1c820ceb7")
-	)
-	(junction
 		(at 50.8 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d54d6044-baf0-4b65-b827-b41c8b1dabd5")
-	)
-	(junction
-		(at 87.63 33.655)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dc6eb0c9-aa2a-4b8e-83bb-998a71f40a83")
 	)
 	(junction
 		(at 40.005 77.47)
@@ -1865,16 +1841,6 @@
 			(type default)
 		)
 		(uuid "08c94a13-793a-4468-87c0-fff300700f9b")
-	)
-	(wire
-		(pts
-			(xy 92.075 33.655) (xy 94.615 33.655)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a127c74-a3fe-4ab9-8d0d-0a132ad0a183")
 	)
 	(wire
 		(pts
@@ -1918,16 +1884,6 @@
 	)
 	(wire
 		(pts
-			(xy 89.535 44.45) (xy 89.535 41.275)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13e858fd-7563-431a-b343-b6e7206337b7")
-	)
-	(wire
-		(pts
 			(xy 58.42 77.47) (xy 62.23 77.47)
 		)
 		(stroke
@@ -1958,16 +1914,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 46.99) (xy 93.345 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29f38173-802a-40e4-9641-51260c58215d")
-	)
-	(wire
-		(pts
 			(xy 151.13 78.74) (xy 151.13 104.14)
 		)
 		(stroke
@@ -1988,16 +1934,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 38.735) (xy 87.63 38.735)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "361321e5-50a5-4f4c-aa22-965eecc78338")
-	)
-	(wire
-		(pts
 			(xy 93.345 46.99) (xy 93.345 52.07)
 		)
 		(stroke
@@ -2008,6 +1944,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 46.99) (xy 93.345 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dcf2b9c-9149-4aa9-9578-69b714aea544")
+	)
+	(wire
+		(pts
 			(xy 90.17 63.5) (xy 95.885 63.5)
 		)
 		(stroke
@@ -2015,16 +1961,6 @@
 			(type default)
 		)
 		(uuid "3fccbcb9-4ca4-4b5a-a058-dbf77716343b")
-	)
-	(wire
-		(pts
-			(xy 92.075 38.735) (xy 96.52 38.735)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44ae70a2-dce8-419b-88a7-30fce59dffb8")
 	)
 	(wire
 		(pts
@@ -2088,6 +2024,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 41.275) (xy 96.52 41.275)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "758d0f35-bf1b-42e6-ad10-d6a3efab71d4")
+	)
+	(wire
+		(pts
 			(xy 102.87 93.98) (xy 148.59 93.98)
 		)
 		(stroke
@@ -2095,36 +2041,6 @@
 			(type default)
 		)
 		(uuid "8c342ead-fc65-4a26-a57e-e87aae771538")
-	)
-	(wire
-		(pts
-			(xy 94.615 36.195) (xy 96.52 36.195)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d0d087f-45aa-4bd9-b911-6094ad4dcae0")
-	)
-	(wire
-		(pts
-			(xy 89.535 41.275) (xy 96.52 41.275)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f34f0cf-9dea-460a-b56d-20b2aff63ff5")
-	)
-	(wire
-		(pts
-			(xy 87.63 38.735) (xy 92.075 38.735)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f9206f3-199e-4547-955f-1faabee8c99e")
 	)
 	(wire
 		(pts
@@ -2158,16 +2074,6 @@
 	)
 	(wire
 		(pts
-			(xy 94.615 33.655) (xy 94.615 36.195)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bcfc55a-6b94-4cfe-9261-53b5136cf229")
-	)
-	(wire
-		(pts
 			(xy 148.59 81.28) (xy 148.59 93.98)
 		)
 		(stroke
@@ -2175,6 +2081,16 @@
 			(type default)
 		)
 		(uuid "9be3a5f5-b54c-43a6-9ba9-304065a6ec23")
+	)
+	(wire
+		(pts
+			(xy 38.1 44.45) (xy 86.36 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ef64fa0-82d0-43e9-81c3-4cb3fffd07af")
 	)
 	(wire
 		(pts
@@ -2195,16 +2111,6 @@
 			(type default)
 		)
 		(uuid "ad23eabc-0d07-46a0-b14f-435bb476c3a3")
-	)
-	(wire
-		(pts
-			(xy 38.1 44.45) (xy 89.535 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aee832c1-e795-4b7e-b57e-b52bc987cbf3")
 	)
 	(wire
 		(pts
@@ -2235,16 +2141,6 @@
 			(type default)
 		)
 		(uuid "b955a3a1-4887-4ec9-bdd4-eed002b298db")
-	)
-	(wire
-		(pts
-			(xy 85.09 33.655) (xy 87.63 33.655)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc03f933-ff80-4eb0-a002-3ad4ed42edb3")
 	)
 	(wire
 		(pts
@@ -2328,6 +2224,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 44.45) (xy 86.36 41.275)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7541585-0d8e-4192-b14e-b98aab16e365")
+	)
+	(wire
+		(pts
 			(xy 31.75 77.47) (xy 33.02 77.47)
 		)
 		(stroke
@@ -2355,16 +2261,6 @@
 			(type default)
 		)
 		(uuid "f1aaf500-e1cb-466d-a7a5-f21b09e253f9")
-	)
-	(wire
-		(pts
-			(xy 87.63 33.655) (xy 92.075 33.655)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5d2e013-5c15-43dd-9985-83edb627a444")
 	)
 	(wire
 		(pts
@@ -2445,27 +2341,6 @@
 		(uuid "2482906b-bb8f-404c-95ea-1daf6890b5f7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 173.355 139.065 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "5V"
-		(shape input)
-		(at 77.47 33.655 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2b123635-6225-4370-9f31-e4a087efffcb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.73 64.135 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2566,6 +2441,27 @@
 	)
 	(global_label "GND"
 		(shape input)
+		(at 96.52 38.735 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4c815766-dfa2-4a4d-937a-417ccae771fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.78 66.675 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
 		(at 109.22 104.14 180)
 		(fields_autoplaced yes)
 		(effects
@@ -2584,6 +2480,27 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "5V"
+		(shape input)
+		(at 96.52 36.195 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b38a2cb-3ee6-43f1-b68d-89417f55e93d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.78 66.675 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -2698,27 +2615,6 @@
 		(uuid "8b2837dd-ff7f-4957-babc-993bc0b98d75")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at -7.62 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 83.82 38.735 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "93191ffe-4c9f-4cca-8fec-fe1973e8c6e3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 66.675 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3195,76 +3091,6 @@
 			(project ""
 				(path "/1276d934-8177-4be4-bcd5-a48ef615db4e"
 					(reference "Y1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized_Small")
-		(at 92.075 36.195 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0205e157-9486-4db0-94d9-f936ad35bf3a")
-		(property "Reference" "C3"
-			(at 95.25 34.3788 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_Polarized_Small"
-			(at 95.25 36.9188 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm"
-			(at 92.075 36.195 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 92.075 36.195 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Polarized capacitor, small symbol"
-			(at 92.075 36.195 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0a27f25f-c84d-4634-b992-beb0989c4c71")
-		)
-		(pin "2"
-			(uuid "16b3f9af-3654-4af2-8b11-52ec8a97529f")
-		)
-		(instances
-			(project "turret_board"
-				(path "/1276d934-8177-4be4-bcd5-a48ef615db4e"
-					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -3951,74 +3777,6 @@
 		)
 	)
 	(symbol
-		(lib_id "custom:R")
-		(at 81.28 33.655 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b0c6999d-6d03-4868-a165-aec80b0c9f74")
-		(property "Reference" "R4"
-			(at 80.1116 31.877 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 82.423 31.877 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "custom:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 81.28 35.433 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 33.655 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 81.28 33.655 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bfab5fa0-1abc-4434-9d9f-d604ba8f4235")
-		)
-		(pin "2"
-			(uuid "99005078-0548-4282-9f9c-55b9729baf41")
-		)
-		(instances
-			(project "turret_board"
-				(path "/1276d934-8177-4be4-bcd5-a48ef615db4e"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 19.05 30.48 0)
 		(unit 1)
@@ -4346,76 +4104,6 @@
 			(project "turret_board"
 				(path "/1276d934-8177-4be4-bcd5-a48ef615db4e"
 					(reference "Distance1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 87.63 36.195 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e427ece2-0914-443a-b19d-429b6221de6c")
-		(property "Reference" "C4"
-			(at 90.805 34.9312 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_Small"
-			(at 90.805 37.4712 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D4.0mm_P2.00mm"
-			(at 87.63 36.195 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 87.63 36.195 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 87.63 36.195 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "92dfa106-3c7d-4fee-8b8f-399b335eab3b")
-		)
-		(pin "1"
-			(uuid "d139011b-fb98-4cda-a7c4-a63233d3fd5e")
-		)
-		(instances
-			(project "turret_board"
-				(path "/1276d934-8177-4be4-bcd5-a48ef615db4e"
-					(reference "C4")
 					(unit 1)
 				)
 			)
