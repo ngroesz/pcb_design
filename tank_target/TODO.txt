@@ -1,0 +1,2 @@
+- Probably connectors for button and LED1 could swap
+- Could consider to make longer but cannot be made wider. Also could put labels on backside
