@@ -1,0 +1,99 @@
+(footprint "LumiLED_L1I0-0940150200000"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Lumileds L1IZ series; nominal land pattern from DS190 Fig. 12. Origin = package center, optical center y=-0.265 mm. Pin 1 = cathode (notch), 2 = anode.")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0be79d81-7e77-4d94-9ee9-5d0db404793d")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "LumiLED_L1I0-0940150200000"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f07473e7-ea1b-4747-bcc4-e341148e4772")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d56b3a1a-1422-4363-8fb6-ed3813b23d42")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97954359-1699-4552-89f8-5d8861ac4a8d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2 -2)
+		(end 2 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5294aef5-a515-4c2a-96d1-823ede9a29fd")
+	)
+	(fp_rect
+		(start -1.85 -1.83)
+		(end 1.85 1.87)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "38c2ffb3-13ed-40e9-a713-eae7678f4b01")
+	)
+	(pad "1" smd rect
+		(at -1.07 0)
+		(size 0.5 2.7)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0)
+		(uuid "23b09707-475b-4c73-8042-ec1cc51d6a38")
+	)
+	(pad "2" smd rect
+		(at 0.03 0)
+		(size 1 2.7)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0)
+		(uuid "7833f545-b4d0-4d2b-898b-ff429c3c9b0d")
+	)
+	(pad "3" smd rect
+		(at 1.13 0)
+		(size 0.5 2.7)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0)
+		(uuid "6f576c92-aca2-408f-8d6a-3d47bc3bee6c")
+	)
+	(embedded_fonts no)
+)
